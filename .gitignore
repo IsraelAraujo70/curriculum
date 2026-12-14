@@ -1,6 +1,6 @@
 *.aux
 *.log
 *.out
-*.pdf
-__pycache__/
-tmp/
+*.fls
+*.fdb_latexmk
+.DS_Store

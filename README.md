@@ -1,32 +1,18 @@
-# Curriculum
+# Curriculum — Israel Araújo de Oliveira
 
-ATS-friendly resumes positioned for mid-level international backend and full-stack roles using Python, TypeScript, and AWS.
+**AI & Full-Stack Software Engineer | TypeScript, Python, Rust, AWS**
 
-## Build
+- **English PDF:** [`english.pdf`](./english.pdf) ([LaTeX source](./english.tex))
+- **Portuguese PDF:** [`portuguese.pdf`](./portuguese.pdf) ([LaTeX source](./portuguese.tex))
 
-```bash
-tectonic english.tex
-tectonic portuguese.tex
-```
+## Links
 
-Generated PDFs are intentionally ignored by Git.
+- Portfolio: [portfolio.israeldeveloper.com.br](https://portfolio.israeldeveloper.com.br/)
+- GitHub: [github.com/IsraelAraujo70](https://github.com/IsraelAraujo70)
+- LinkedIn: [linkedin.com/in/araisr](https://www.linkedin.com/in/araisr/)
+- X: [x.com/calop1337](https://x.com/calop1337)
+- Email: `israelaraujodeoliveira@gmail.com`
 
-## Gate tests
+---
 
-```bash
-python3 -m unittest discover -s tests -v
-python3 scripts/validate_resume.py
-```
-
-The validator checks role positioning, experience consistency, required evidence, risky wording, and the presence of the periodic quality eval.
-
-## Periodic quality eval
-
-Run before publishing a new resume version:
-
-```bash
-./evals/run.sh english.tex
-```
-
-The eval uses local Claude Code and must score at least 85/100 with no disqualifier from `evals/midlevel_resume_rubric.md`.
-
+*This repository is a deterministically generated public mirror (profile updated `2026-12-14`).*

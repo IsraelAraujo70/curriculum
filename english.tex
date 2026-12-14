@@ -1,125 +1,102 @@
-\documentclass[a4paper,10pt]{article}
-\usepackage[utf8]{inputenc}
+% GENERATED DETERMINISTICALLY FROM career/profile/profile.json — DO NOT HAND-EDIT.
+% Variant: ai-engineer | Language: en | Profile updated: 2026-12-14
+\documentclass[a4paper,9.5pt]{extarticle}
+\usepackage{fontspec}
+\setmainfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf, ItalicFont=lmsans10-oblique.otf, BoldItalicFont=lmsans10-boldoblique.otf, Ligatures={TeX,NoCommon}]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf, ItalicFont=lmsans10-oblique.otf, BoldItalicFont=lmsans10-boldoblique.otf, Ligatures={TeX,NoCommon}]
+\setmonofont{lmmono10-regular.otf}[Ligatures=NoCommon]
 \usepackage{geometry}
 \usepackage{parskip}
 \usepackage{enumitem}
 \usepackage{hyperref}
-\geometry{top=1.2cm, bottom=1.5cm, left=1.3cm, right=1.3cm}
-
-% FONT
-\renewcommand{\familydefault}{\sfdefault}
-
-% LINKS
-\hypersetup{
-    colorlinks=true,
-    urlcolor=cyan,
-    linkcolor=black
-}
+\usepackage{titlesec}
+\geometry{top=1.0cm, bottom=1.05cm, left=1.25cm, right=1.25cm}
+\pagestyle{empty}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedright
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=black}
 
 \begin{document}
 
-% ==========================
-% HEADER
-% ==========================
 \begin{center}
-    {\LARGE \textbf{Israel Araújo de Oliveira}}\\[3pt]
-    \textbf{Mid-Level Backend / Full-Stack Engineer | Python, TypeScript, AWS}\\[3pt]
-    Poços de Caldas, MG, Brazil —
-    \href{mailto:israelaraujodeoliveira@gmail.com}{israelaraujodeoliveira@gmail.com} —
-    +55 35 9997421900\\
-    \href{https://www.linkedin.com/in/araisr/}{linkedin.com/in/araisr} •
-    \href{https://github.com/IsraelAraujo70}{github.com/IsraelAraujo70} •
-    \href{https://portfolio.israeldeveloper.com.br/}{portfolio.israeldeveloper.com.br}
+    {\LARGE \textbf{Israel Araújo de Oliveira}}\\[2pt]
+    \textbf{AI \& Full-Stack Software Engineer | TypeScript, Python, Rust, AWS}\\[2pt]
+    Poços de Caldas, MG, Brazil --- \href{mailto:israelaraujodeoliveira@gmail.com}{israelaraujodeoliveira@gmail.com} --- +55 35 99742-1900\\
+    \href{https://www.linkedin.com/in/araisr/}{linkedin.com/in/araisr} \textbullet\ \href{https://github.com/IsraelAraujo70}{github.com/IsraelAraujo70} \textbullet\ \href{https://portfolio.israeldeveloper.com.br/}{portfolio.israeldeveloper.com.br} \textbullet\ \href{https://x.com/calop1337}{x.com/calop1337}
 \end{center}
 
-% ==========================
-% SUMMARY
-% ==========================
 \section*{Professional Summary}
-Mid-level backend and full-stack engineer with 3+ years of professional software development experience. I build production SaaS products, integrations, and asynchronous workflows with \textbf{Python, TypeScript, and AWS}. Promoted from junior to mid-level in four months and later trusted with technical leadership, architecture, code review, and mentoring responsibilities. Experienced working end to end across APIs, cloud infrastructure, testing, CI/CD, observability, and AI-assisted document workflows.
+AI and full-stack software engineer with 3+ years of experience building production agent systems, LLM evaluation harnesses, event-driven cloud platforms, and developer infrastructure with \textbf{TypeScript, Node.js, Python, Rust, and AWS}. Shipped gVisor-sandboxed autonomous agents, bounded LLM assistants with deterministic policy tables and live evals, Rust formal verification tooling, and high-throughput serverless systems.
 
-% ==========================
-% SKILLS
-% ==========================
-\section*{Technologies \& Tools}
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item \textbf{Core:} Python, TypeScript, JavaScript, PHP, SQL; working knowledge of Go and Rust
-    \item \textbf{Backend \& Frontend:} Django, FastAPI, Node.js, REST APIs, React, Next.js, AngularJS
-    \item \textbf{Cloud \& Data:} AWS Lambda, SQS, SNS, S3, DynamoDB, Cognito, PostgreSQL, Redis, Terraform, Docker
-    \item \textbf{Quality \& Delivery:} pytest, Jest, Cypress, Playwright, integration/E2E testing, GitHub Actions, Buddy CI/CD, observability
-    \item \textbf{Architecture \& AI:} Multi-tenant SaaS, event-driven systems, hexagonal architecture, RBAC, audit logging, LLM document extraction
+\section*{Technical Skills}
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item \textbf{AI Engineering \& Agents:} Claude Agent SDK, MCP servers, tool calling, OpenRouter/OpenAI/Gemini APIs, LLM eval harnesses, RAG (pgvector), gVisor/Docker sandboxing, deterministic policy tables, document extraction
+    \item \textbf{Languages \& Frameworks:} TypeScript, Node.js, Bun, Python, Rust, SQL, PHP; Next.js, React, NestJS/Fastify, FastAPI, Django, Axum, REST APIs
+    \item \textbf{Cloud, Infra \& Data:} AWS (Lambda, EC2 Spot, ECS Fargate, SQS FIFO/Delay, DynamoDB, S3, Cognito, X-Ray, Rekognition), Terraform/Terragrunt, Packer, Docker, PostgreSQL, Redis, Kafka (MSK)
+    \item \textbf{Verification, Quality \& Delivery:} TLA+ formal verification (everystate), Playwright, Cypress, Jest, pytest, Stryker mutation testing, oxlint, tsgo, oasdiff, GitHub Actions, Buddy CI/CD, Grafana/CloudWatch
 \end{itemize}
 
-% ==========================
-% EXPERIENCE
-% ==========================
 \section*{Professional Experience}
-
-\textbf{ComicConnect — TypeScript / PHP / Terraform Developer (Contract)} \hfill 04/2026 -- Present
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item Build and operate a full-stack messaging platform using \textbf{Next.js}, \textbf{TypeScript}, AWS Lambda, and a shared-domain monorepo.
-    \item Designed event-driven processing with \textbf{DynamoDB transactions}, conditional writes, and \textbf{SQS FIFO} ordering to preserve consistency under concurrent requests.
-    \item Provision AWS infrastructure with \textbf{Terraform}, including Lambda, DynamoDB, SQS, API Gateway, Cognito, CloudWatch, and IAM.
-    \item Integrate Twilio messaging with a legacy \textbf{Laravel/PHP} platform and maintain reproducible local and CI/CD environments with LocalStack and Buddy.
+\noindent\textbf{Moneria --- Software Engineer --- Platform, AI Tooling \& Backend} \hfill Oct 2026 -- Present
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item Built a headless Slack/Linear engineering agent (\textbf{Claude Agent SDK}, \textbf{gVisor sandboxes}, credential-free host + token broker) and risk-tiered CI running AI code review and exploratory AI QA on ephemeral stacks (APIs, Postgres, Redis, Kafka) that caught live financial idempotency bugs.
+    \item Architected ephemeral \textbf{AWS EC2 Spot} GitHub Actions runners (Terraform/Terragrunt, weekly \textbf{Packer AMI}, NAT-free VPC avoiding \textasciitilde{}USD 8.8k/mo egress, 18 Spot pools, IMDSv2 drain watcher) --- cutting CI spend \textbf{68\%--84\%} (\textasciitilde{}USD 1,144 to \textasciitilde{}USD 180--370/mo), concurrency 20 to 100, and queue wait \textbf{105s to 1.9s}.
+    \item Migrated monorepo from Node/Yarn/Jest/Webpack/ESLint/tsc to \textbf{Bun, oxlint, tsgo}, and 5-way tmpfs Postgres sharding --- cutting CI from \textbf{\textasciitilde{}33 min to 7 min}, lint \textbf{12.9x} (3,834 files), strict typecheck \textbf{5.9x}, Stryker diff-mutation \textbf{17 min to 2m38s}, and burst API cold starts \textbf{2.3x} (68\% smaller image).
+    \item Authored \textbf{10 TLA+ models (123 configs)} for financial state machines (catching a real double-refund race) and migrated CI checking to Rust \textbf{everystate} (\textbf{6.2x faster}, 25.7M states); cleared \textbf{3,542} TS strict errors via AST codemods, built \textbf{20 custom AST lint rules} (1,030+ tests), and shipped a 605-route API/security harness.
+    \item Shipped core fintech systems across 8 repos: KYC v2 (AWS Rekognition Face Liveness, daily UN/OFAC/EU sanctions checks), multi-tenant RBAC/2FA auth migration, Embedded/ISO partner platform with Web/RN/Swift/Kotlin/Node SDKs, oasdiff OpenAPI gates, Grafana/X-Ray, and automated ECS rollbacks.
+\end{itemize}
+\vspace{3pt}
+\noindent\textbf{Metropolis Comics / ComicConnect --- Full-Stack \& AI Software Engineer (Contract)} \hfill Apr 2026 -- Present
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item Built \textbf{InsiderXL} solo (172k LOC TS monorepo, 163 Terraform resources, 15 DynamoDB tables, 7 Lambdas, 10 SQS/DLQ queues, 2 Next.js 16 SSR Amplify apps, 367 test suites) for SMS/MMS/RCS drops, proxy-bidding auctions with anti-sniping, and PDF invoicing.
+    \item Designed bounded AI member assistant (\textbf{Jev}) separating pure fact extraction, single-call OpenRouter classification, and a deterministic policy table with zero-PII billing boundaries --- lifting live evals from \textbf{62.2\% (28/45) to 100\% (51/51)} plus \textbf{201/201} deterministic LocalStack checks.
+    \item Delivered \textbf{30x+ auction latency gains} and \textbf{-54\% Lambda compute} under 1,000-participant load tests by decoupling SQS FIFO groups, moving timers to an SQS delay queue, and tree-shaking ESM bundles --- cutting JOIN/BID median from \textbf{18.1s / 21.6s to 0.55s / 0.69s} and cold starts 25\%--31\%.
+    \item Modernized legacy PHP/MySQL/Redis storefront (\textbf{metrocc}): split a 120s filter query into 5 parallel Redis-cached JSON endpoints + Online DDL indexes (16--32x faster, verified on 583k listings), shipped MySQL 8 fixes across 16+ models, and curbed bot crawl traps.
+\end{itemize}
+\vspace{3pt}
+\noindent\textbf{GarantiaBR --- Full-Stack Python Developer / Technical Lead} \hfill Oct 2025 -- May 2026
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item Assumed technical leadership in 4 months (architecture, reviews, mentoring) and architected a Python/AWS Lambda integration engine connecting \textbf{10+ banking, government, and accounting providers} via domain adapters.
+    \item Delivered an \textbf{LLM document extraction pipeline} with schema validation, legibility checks, S3 presigned uploads, explicit failure handling, and human-review fallbacks.
+    \item Built a \textbf{multi-tenant SaaS} platform with granular RBAC, audit logging, and SQS/SNS event-driven billing and notifications (email, Slack, webhooks).
+\end{itemize}
+\vspace{3pt}
+\noindent\textbf{AdaSistemas --- Junior to Mid-Level Full-Stack Developer} \hfill Jan 2025 -- Oct 2025
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item Promoted to mid-level in 4 months; built secure \textbf{PHP/PostgreSQL} REST APIs for banking integrations and introduced \textbf{Cypress E2E testing} to a legacy AngularJS/PHP app.
+\end{itemize}
+\vspace{3pt}
+\noindent\textbf{Freelance Developer --- Frontend Developer} \hfill Jun 2023 -- Jun 2025
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item Delivered React web apps, third-party API integrations, and Jest test suites for small-business clients with focus on performance and accessibility.
 \end{itemize}
 
-\textbf{GarantiaBR — Full Stack Python Developer} \hfill 10/2025 -- 05/2026
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item Assumed technical leadership responsibilities within four months, supporting architecture decisions, code review, and mentoring across a multi-service product platform.
-    \item Architected an integration engine connecting \textbf{10+ banking, government, and accounting providers} through Python services and AWS Lambda with asynchronous flows and domain adapters.
-    \item Built a \textbf{multi-tenant SaaS platform} with granular RBAC, multi-step onboarding, audit logging, organizational hierarchy, and production observability.
-    \item Delivered an LLM-assisted document pipeline with schema-aware extraction, legibility checks, S3 presigned uploads, explicit failure handling, and human-review fallbacks.
-    \item Implemented event-driven billing and multi-channel notification workflows using \textbf{SQS/SNS}, usage tracking, tenant-level invoicing, email, Slack, and webhooks.
+\section*{Projects}
+\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt, label=\textbullet]
+    \item \textbf{Hail --- Native macOS Voice-Driven Agentic Browser} (\href{https://github.com/IsraelAraujo70/hail}{GitHub}): GPU-rendered Rust browser (44k LOC, 386 tests, 24 releases) with local VAD, pluggable STT/LLM tool calling (OpenRouter, Gemini Live, Claude Code, local GGUF), WKWebView form dictation, isolated personas, Keychain/Bitwarden 2FA, and an LTL UI explorer.
+    \item \textbf{Anabasis --- Formal Verification \& Rust TLA+ Model Checker} (\href{https://github.com/IsraelAraujo70/anabasis}{GitHub}): Safe Rust formal verification CLI + built-in TLA+ engine (\textbf{everystate}) extracting NestJS/Prisma TS slices, mapping counterexamples to \texttt{file:line:col}, and supporting mutation testing (\texttt{anabasis mutate}). Runs 6.2x faster than Java TLC in production CI.
+    \item \textbf{computer-use-linux (Fork) --- macOS Background Computer-Use MCP \& Benchmark} (\href{https://github.com/IsraelAraujo70/computer-use-linux}{GitHub}): 104 commits adding a native macOS background backend (\texttt{CGEventPostToPid} + AX tree, zero focus steal) and a 22-task benchmark lifting Hard pass rates \textbf{69\% to 100\%} (2.29x) and \textbf{75\% to 100\%} (2.03x), with ablation proving a11y grounding.
+    \item \textbf{Reason --- Collaborative AI Workspace \& MCP Server} (\href{https://github.com/IsraelAraujo70/notion-clone}{GitHub} \textbullet\ \href{https://reason.israeldeveloper.com.br}{Live}): Real-time block workspace (Rust/Axum, Next.js, PostgreSQL/pgvector) where AI writes share the human LWW operation log, auth, sync, and undo path via SSE approval previews and an authenticated MCP server.
 \end{itemize}
 
-\newpage
-\textbf{AdaSistemas — Junior to Mid-Level Full-Stack Developer} \hfill 01/2025 -- 10/2025
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item Promoted from junior to mid-level after four months, then supported sprint priorities, code review, and technical decisions.
-    \item Built secure REST APIs for banking integrations and financial transaction processing using \textbf{PHP} and \textbf{PostgreSQL}.
-    \item Introduced \textbf{Cypress E2E testing} to a large legacy application, improving release confidence and regression detection.
-    \item Delivered production features and incident fixes across AngularJS, PHP, PostgreSQL, and automated internal workflows.
+\section*{Open Source}
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item \textbf{longbridge/gpui-kit} (Rust, PR \href{https://github.com/longbridge/gpui-kit/pull/4121}{\#4121}): Expose diff source line text as accessibility value
+    \item \textbf{anomalyco/opencode} (TypeScript, PR \href{https://github.com/anomalyco/opencode/pull/11971}{\#11971}): Native Wayland toggle on Linux desktop app
+    \item \textbf{NoeFabris/opencode-antigravity-auth} (TypeScript, PR \href{https://github.com/NoeFabris/opencode-antigravity-auth/pull/194}{\#194}): Treat 'Resource has been exhausted' as temporary capacity error
 \end{itemize}
 
-\textbf{Freelance Developer — Frontend} \hfill 06/2023 -- 06/2025
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item Delivered React applications, third-party API integrations, and Jest test suites for client projects, with focus on performance and accessibility.
-\end{itemize}
-
-% ==========================
-% OPEN SOURCE
-% ==========================
-\vspace{-4pt}
-\section*{Open Source Contributions}
-Accepted contributions to \textbf{Zed Editor}, \textbf{OpenCode}, and \textbf{T3Code}, including Git tooling, Linux/Wayland support, Debian packaging, and serialization fixes. Links and code are available on GitHub.
-
-% ==========================
-% PROJECTS
-% ==========================
-\vspace{-4pt}
-\section*{Personal Projects}
-
-\textbf{Notion Clone — Collaborative Workspace} \hfill \href{https://github.com/IsraelAraujo70/notion-clone}{GitHub}\\
-Real-time workspace with a block model, WebSocket synchronization, permission-scoped search, trash/restore, and AI writes routed through the same operation path. Next.js, PostgreSQL/pgvector, Rust/Axum.
-
-\vspace{4pt}
-\textbf{Drive Clone — Cloud Storage Platform} \hfill \href{https://github.com/IsraelAraujo70/drive-clone}{GitHub}\\
-Full-stack storage application with authorization, folders, resumable multipart uploads, sharing, quota enforcement, permission-scoped search, background jobs, PostgreSQL metadata, and S3-compatible object storage.
-
-% ==========================
-% EDUCATION
-% ==========================
 \section*{Education}
-\begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item \textbf{Bachelor's in Software Engineering} — UNINTER (2025--2029)
-    \item \textbf{Interdisciplinary Bachelor's in Science and Technology} — UNIFAL (2022--2025)
-    \item \textbf{Full Stack Python Development} — EBAC (2024--2025)
+\begin{itemize}[leftmargin=*, itemsep=1.5pt, topsep=2pt, label=\textbullet]
+    \item \textbf{Bachelor's in Software Engineering} --- UNINTER (2025--2029, in progress)
+    \item \textbf{Interdisciplinary Bachelor's in Science and Technology} --- UNIFAL (2022--2025, not completed)
+    \item \textbf{Full Stack Python Development} --- EBAC (2024--2025)
 \end{itemize}
 
-% ==========================
-% LANGUAGES
-% ==========================
 \section*{Languages}
-Portuguese (Native) • English (Professional working proficiency)
+Portuguese (Native) \textbullet\ English (Professional working proficiency)
 
 \end{document}
